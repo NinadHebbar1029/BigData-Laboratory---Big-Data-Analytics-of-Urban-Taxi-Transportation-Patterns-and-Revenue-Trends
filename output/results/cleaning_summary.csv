@@ -1,0 +1,2 @@
+months,raw_records,cleaned_records,removed_records,removed_percent,clean_csv_size_mb,write_seconds
+"2023-01,2023-02,2023-03",9384487,8771766,612721,6.53,591.14,14.32

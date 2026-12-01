@@ -1,0 +1,12 @@
+,records_violating,percent_of_raw
+1_pickup_in_selected_months,139,0.0
+2_no_nulls_in_key_columns,236179,2.52
+3_distance_0_to_100,135785,1.45
+4a_fare_0_to_500,82956,0.88
+4b_total_0_to_1000,81604,0.87
+4c_tip_not_negative,731,0.01
+5_passengers_1_to_6,393040,4.19
+6_duration_1_to_180_min,113012,1.2
+7_valid_zone_ids,0,0.0
+8_valid_payment_type,236180,2.52
+9_speed_le_80mph,8701,0.09

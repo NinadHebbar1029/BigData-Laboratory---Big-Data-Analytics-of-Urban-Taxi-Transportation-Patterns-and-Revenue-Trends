@@ -1,0 +1,19 @@
+borough,zone,trips,revenue,rank_in_borough
+Bronx,West Concourse,664,19143.0,1
+Bronx,Mott Haven/Port Morris,618,17049.0,2
+Bronx,Co-Op City,570,23841.0,3
+Brooklyn,Downtown Brooklyn/MetroTech,4290,135329.0,1
+Brooklyn,Brooklyn Heights,2938,93505.0,2
+Brooklyn,Fort Greene,2695,72384.0,3
+EWR,Newark Airport,67,7750.0,1
+Manhattan,Upper East Side South,415603,8306344.0,1
+Manhattan,Midtown Center,411000,9899792.0,2
+Manhattan,Upper East Side North,380912,7926793.0,3
+Queens,JFK Airport,435147,34627350.0,1
+Queens,LaGuardia Airport,279349,18160842.0,2
+Queens,East Elmhurst,38272,2344234.0,3
+Staten Island,Bloomfield/Emerson Hill,173,11743.0,1
+Staten Island,Arden Heights,142,12723.0,2
+Staten Island,Charleston/Tottenville,95,6705.0,3
+Unknown,Unknown,96213,3324951.0,1
+Unknown,Outside of NYC,944,75774.0,2

@@ -1,0 +1,4 @@
+check,passed
+Hourly counts MapReduce vs Pig vs Spark,True
+Top 10 pickup zones MapReduce vs Pig,True
+Top 10 pickup zones Pig vs Spark,True

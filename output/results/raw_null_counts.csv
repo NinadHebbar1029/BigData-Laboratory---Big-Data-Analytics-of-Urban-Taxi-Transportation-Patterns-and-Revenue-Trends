@@ -1,0 +1,14 @@
+,null_count,null_percent
+VendorID,0,0.0
+tpep_pickup_datetime,0,0.0
+tpep_dropoff_datetime,0,0.0
+passenger_count,236179,2.517
+trip_distance,0,0.0
+RatecodeID,236179,2.517
+PULocationID,0,0.0
+DOLocationID,0,0.0
+payment_type,0,0.0
+fare_amount,0,0.0
+tip_amount,0,0.0
+tolls_amount,0,0.0
+total_amount,0,0.0

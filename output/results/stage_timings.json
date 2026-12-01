@@ -1,0 +1,21 @@
+{
+  "MapReduce": {
+    "hourly": 57.92,
+    "payment": 58.7,
+    "zones": 56.382,
+    "monthly": 58.698,
+    "dow": 51.147,
+    "routes": 46.091
+  },
+  "Pig": {
+    "hourly": 35.442,
+    "topzones": 37.048,
+    "monthly": 42.287,
+    "daytype": 33.069,
+    "routes": 40.504
+  },
+  "Spark": {
+    "hourly": 3.816,
+    "topzones": 2.073
+  }
+}

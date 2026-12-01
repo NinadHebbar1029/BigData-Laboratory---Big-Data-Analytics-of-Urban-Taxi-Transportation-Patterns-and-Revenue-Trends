@@ -1,0 +1,4 @@
+Tool,Task 1: hourly (s),Task 2: top zones (s),Lines of code (task 1),Language
+Hadoop MapReduce,57.92,56.382,27,Python (Hadoop Streaming)
+Apache Pig,35.442,37.048,5,Pig Latin
+Apache Spark,3.816,2.073,3,Python (PySpark)

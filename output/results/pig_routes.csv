@@ -1,0 +1,11 @@
+pickup_zone,dropoff_zone,trips,avg_fare
+Upper East Side South,Upper East Side North,61242,8.643514254923092
+Unknown,Unknown,54945,19.075746655746656
+Upper East Side North,Upper East Side South,52079,9.284823057278366
+Upper East Side North,Upper East Side North,39481,6.712959904764305
+Upper East Side South,Upper East Side South,38506,7.1475149327377485
+Midtown Center,Upper East Side South,27372,9.775036533684055
+Upper East Side South,Midtown Center,26711,9.819276702482115
+Midtown Center,Upper East Side North,24896,13.659571818766064
+Lincoln Square East,Upper West Side South,23532,8.020635730069692
+Upper West Side South,Upper West Side North,23205,7.1764218918336615
